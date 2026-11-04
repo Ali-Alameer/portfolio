@@ -63,7 +63,7 @@ export const themes: {
     id: "language",
     label: "Vision + language",
     title: "Multimodal AI for industry",
-    body: "Vision-language and speech models built with industrial partners. A current KTP covers digital building surveys, and previous KTPs covered motor insurance claims and document query management; court transcription work came through a research grant (ELI) and consultancy.",
+    body: "Vision-language and speech models built with industrial partners. An ongoing KTP covers digital building surveys, and previous KTPs covered motor insurance claims and document query management; court transcription work came through a research grant (ELI) and consultancy.",
     tag: "survey · damp_mould  0.88",
   },
   {
@@ -135,19 +135,19 @@ export type Grant = {
   amount: number; // GBP
   amountNote?: string; // qualifies the amount, e.g. when it is only Salford's share
   kind: "Grant" | "KTP" | "Consultancy";
-  status: "Ongoing" | "Completed";
+  status: "Ongoing" | "Previous";
 };
 
 export const grants: Grant[] = [
   { title: "Vision-language model for digital surveying", funder: "Innovate UK", partner: "Corelain Ltd", amount: 287332, kind: "KTP", status: "Ongoing" },
-  { title: "Computer vision and NLP for motor insurance", funder: "Innovate UK", partner: "Whichrate Ltd", amount: 298230, kind: "KTP", status: "Completed" },
-  { title: "Vision and NLP for text and image query management", funder: "Innovate UK", partner: "TSK Group", amount: 293603, kind: "KTP", status: "Completed" },
+  { title: "Computer vision and NLP for motor insurance", funder: "Innovate UK", partner: "Whichrate Ltd", amount: 298230, kind: "KTP", status: "Previous" },
+  { title: "Vision and NLP for text and image query management", funder: "Innovate UK", partner: "TSK Group", amount: 293603, kind: "KTP", status: "Previous" },
   { title: "Sustainable dairy farming via machine vision", funder: "British Council / ISPF", amount: 79942, kind: "Grant", status: "Ongoing" },
-  { title: "ELI: Expert Legal Intelligence", funder: "Research grant", amount: 78514, amountNote: "Salford share", kind: "Grant", status: "Completed" },
-  { title: "Ethical AI auditing tool validation", funder: "Research grant", amount: 2500, kind: "Grant", status: "Completed" },
-  { title: "ASR bias and fairness evaluation for legal deployment", funder: "Industry", amount: 37728, kind: "Consultancy", status: "Completed" },
-  { title: "Personalised AI recommendation engine", funder: "World Privilege Ltd", amount: 19743, kind: "Consultancy", status: "Completed" },
-  { title: "Applied AI safety training programme", funder: "Industry", amount: 16000, kind: "Consultancy", status: "Completed" },
+  { title: "ELI: Expert Legal Intelligence", funder: "Research grant", amount: 78514, amountNote: "Salford share", kind: "Grant", status: "Previous" },
+  { title: "Ethical AI auditing tool validation", funder: "Research grant", amount: 2500, kind: "Grant", status: "Previous" },
+  { title: "ASR bias and fairness evaluation for legal deployment", funder: "Industry", amount: 37728, kind: "Consultancy", status: "Previous" },
+  { title: "Personalised AI recommendation engine", funder: "World Privilege Ltd", amount: 19743, kind: "Consultancy", status: "Previous" },
+  { title: "Applied AI safety training programme", funder: "Industry", amount: 16000, kind: "Consultancy", status: "Previous" },
 ];
 
 export const modules = [

@@ -219,7 +219,7 @@ export default function Home() {
             <h2 id="funding-h">Grants, KTPs and consultancy</h2>
             <p className={styles.intro}>
               <CountUp value={totalFunding} prefix="£" /> across {grants.length} awards, including {ongoing.length}{" "}
-              projects in progress worth {gbp.format(ongoingTotal)}. One of those is a current KTP, an Innovate UK
+              projects in progress worth {gbp.format(ongoingTotal)}. One of those is an ongoing KTP, an Innovate UK
               Knowledge Transfer Partnership that places a KTP Associate inside the partner
               company. The table also lists two previous KTPs.
             </p>

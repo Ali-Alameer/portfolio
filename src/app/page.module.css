@@ -938,7 +938,7 @@
   background: currentColor;
 }
 
-.status[data-status="Completed"] {
+.status[data-status="Previous"] {
   color: color-mix(in srgb, var(--box) 70%, var(--muted));
   background: color-mix(in srgb, var(--box) 9%, transparent);
 }
