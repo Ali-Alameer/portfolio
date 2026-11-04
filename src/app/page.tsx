@@ -219,9 +219,9 @@ export default function Home() {
             <h2 id="funding-h">Grants, KTPs and consultancy</h2>
             <p className={styles.intro}>
               <CountUp value={totalFunding} prefix="£" /> across {grants.length} awards, including {ongoing.length}{" "}
-              projects in progress worth {gbp.format(ongoingTotal)}. Three of those are Innovate UK
-              Knowledge Transfer Partnerships, each placing a KTP Associate inside the partner
-              company.
+              projects in progress worth {gbp.format(ongoingTotal)}. One of those is a current KTP, an Innovate UK
+              Knowledge Transfer Partnership that places a KTP Associate inside the partner
+              company. The table also lists two previous KTPs.
             </p>
           </div>
           {/* rows and bar segments highlight each other (components/Interactions) */}
@@ -373,9 +373,20 @@ export default function Home() {
               </ul>
             </div>
             <div>
-              <h3>KTP Associates</h3>
+              <h3>Current KTP Associates</h3>
               <ul data-stagger>
-                {supervision.ktpAssociates.map((s) => (
+                {supervision.ktpAssociates.current.map((s) => (
+                  <li key={s.name}>
+                    <span className={styles.personName}>{s.name}</span>
+                    <span>{s.topic}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3>Previous KTP Associates</h3>
+              <ul data-stagger>
+                {supervision.ktpAssociates.previous.map((s) => (
                   <li key={s.name}>
                     <span className={styles.personName}>{s.name}</span>
                     <span>{s.topic}</span>

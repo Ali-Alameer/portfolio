@@ -63,7 +63,7 @@ export const themes: {
     id: "language",
     label: "Vision + language",
     title: "Multimodal AI for industry",
-    body: "Vision-language and speech models built with industrial partners. Knowledge Transfer Partnerships cover digital building surveys, motor insurance claims and document query management; court transcription work came through a research grant (ELI) and consultancy.",
+    body: "Vision-language and speech models built with industrial partners. A current KTP covers digital building surveys, and previous KTPs covered motor insurance claims and document query management; court transcription work came through a research grant (ELI) and consultancy.",
     tag: "survey · damp_mould  0.88",
   },
   {
@@ -140,8 +140,8 @@ export type Grant = {
 
 export const grants: Grant[] = [
   { title: "Vision-language model for digital surveying", funder: "Innovate UK", partner: "Corelain Ltd", amount: 287332, kind: "KTP", status: "Ongoing" },
-  { title: "Computer vision and NLP for motor insurance", funder: "Innovate UK", partner: "Whichrate Ltd", amount: 298230, kind: "KTP", status: "Ongoing" },
-  { title: "Vision and NLP for text and image query management", funder: "Innovate UK", partner: "TSK Group", amount: 293603, kind: "KTP", status: "Ongoing" },
+  { title: "Computer vision and NLP for motor insurance", funder: "Innovate UK", partner: "Whichrate Ltd", amount: 298230, kind: "KTP", status: "Completed" },
+  { title: "Vision and NLP for text and image query management", funder: "Innovate UK", partner: "TSK Group", amount: 293603, kind: "KTP", status: "Completed" },
   { title: "Sustainable dairy farming via machine vision", funder: "British Council / ISPF", amount: 79942, kind: "Grant", status: "Ongoing" },
   { title: "ELI: Expert Legal Intelligence", funder: "Research grant", amount: 78514, amountNote: "Salford share", kind: "Grant", status: "Completed" },
   { title: "Ethical AI auditing tool validation", funder: "Research grant", amount: 2500, kind: "Grant", status: "Completed" },
@@ -185,9 +185,13 @@ export const supervision = {
     { name: "Elham Albaroudi", degree: "PhD", topic: "AI fairness in job hiring" },
     { name: "Kumail Abbas", degree: "PhD", topic: "Machine vision for cow behaviour detection, with Chulalongkorn University and the University of Bristol" },
   ],
-  ktpAssociates: [
-    { name: "Zeeshan Afzal", topic: "Vision-language model digital surveying tool" },
-    { name: "Mohamed Maharoof", topic: "LLM and vision models for indexing and cross-referencing, TSK Group KTP" },
-    { name: "AJ Shoaib", topic: "Computer vision and NLP for motor insurance" },
-  ],
+  ktpAssociates: {
+    current: [
+      { name: "Zeeshan Afzal", topic: "Vision-language model digital surveying tool" },
+    ],
+    previous: [
+      { name: "Mohamed Maharoof", topic: "LLM and vision models for indexing and cross-referencing, TSK Group KTP" },
+      { name: "AJ Shoaib", topic: "Computer vision and NLP for motor insurance" },
+    ],
+  },
 };
