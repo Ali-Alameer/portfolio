@@ -143,6 +143,7 @@ export const grants: Grant[] = [
   { title: "Computer vision and NLP for motor insurance", funder: "Innovate UK", partner: "Whichrate Ltd", amount: 298230, kind: "KTP", status: "Previous" },
   { title: "Vision and NLP for text and image query management", funder: "Innovate UK", partner: "TSK Group", amount: 293603, kind: "KTP", status: "Previous" },
   { title: "Sustainable dairy farming via machine vision", funder: "British Council / ISPF", amount: 79942, kind: "Grant", status: "Ongoing" },
+  { title: "AI for livestock health and welfare: pilot study", funder: "Informatics Research Centre, University of Salford (internal funding)", amount: 2000, kind: "Grant", status: "Ongoing" },
   { title: "ELI: Expert Legal Intelligence", funder: "Research grant", amount: 78514, amountNote: "Salford share", kind: "Grant", status: "Previous" },
   { title: "Ethical AI auditing tool validation", funder: "Research grant", amount: 2500, kind: "Grant", status: "Previous" },
   { title: "ASR bias and fairness evaluation for legal deployment", funder: "Industry", amount: 37728, kind: "Consultancy", status: "Previous" },
