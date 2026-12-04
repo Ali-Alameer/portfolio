@@ -114,7 +114,7 @@ export default function Home() {
                     </a>
                   </span>
                 ))}{" "}
-                (MDPI). {profile.phd}.
+                (MDPI). {profile.phd}. {profile.fellowship}.
               </p>
               <div className={`${styles.actions} ${styles.enter}`} style={step(4)}>
                 <a className={styles.primary} href={`mailto:${profile.email}`}>
@@ -507,6 +507,11 @@ export default function Home() {
             <li>
               <a href={profile.links.github} target="_blank" rel="noreferrer">
                 GitHub
+              </a>
+            </li>
+            <li>
+              <a href={profile.links.linkedin} target="_blank" rel="noreferrer">
+                LinkedIn
               </a>
             </li>
           </ul>
