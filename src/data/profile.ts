@@ -15,6 +15,7 @@ export const profile = {
     "I build multimodal machine learning methods that integrate high-dimensional visual, temporal and textual data, and put them to work in places that are hard on models: livestock barns, courtrooms, insurance claims and building surveys.",
   links: {
     scholar: "https://scholar.google.com/citations?user=tiQjPacAAAAJ&hl=en",
+    orcid: "https://orcid.org/0000-0002-7969-3609",
     github: "https://github.com/Ali-Alameer",
     linkedin: "https://www.linkedin.com/in/ali-alameer/",
     salford: "https://www.salford.ac.uk/our-staff/ali-alameer",

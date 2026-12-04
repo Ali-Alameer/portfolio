@@ -506,6 +506,11 @@ export default function Home() {
               </a>
             </li>
             <li>
+              <a href={profile.links.orcid} target="_blank" rel="noreferrer">
+                ORCID
+              </a>
+            </li>
+            <li>
               <a href={profile.links.github} target="_blank" rel="noreferrer">
                 GitHub
               </a>
