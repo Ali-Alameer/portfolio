@@ -48,6 +48,7 @@ const nav = [
   { href: "#funding", label: "Funding" },
   { href: "#teaching", label: "Teaching" },
   { href: "#publications", label: "Publications" },
+  { href: "#editorial", label: "Editorial" },
   { href: "#contact", label: "Contact" },
 ];
 
