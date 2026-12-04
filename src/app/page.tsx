@@ -15,6 +15,7 @@ import Interactions from "@/components/Interactions";
 import Reveal from "@/components/Reveal";
 import ThemeToggle from "@/components/ThemeToggle";
 import {
+  editorialRoles,
   grants,
   modules,
   profile,
@@ -104,7 +105,16 @@ export default function Home() {
             <div className={styles.heroText}>
               <p className={`${styles.lede} ${styles.enter}`} style={step(2)}>{profile.summary}</p>
               <p className={`${styles.credentials} ${styles.enter}`} style={step(3)}>
-                {profile.school}, {profile.university}. {profile.senate}. {profile.phd}.
+                {profile.school}, {profile.university}. {profile.senate}. Editorial Board Member,{" "}
+                {editorialRoles.current.map((r, i) => (
+                  <span key={r.journal}>
+                    {i > 0 ? " and " : null}
+                    <a href={r.url} target="_blank" rel="noreferrer">
+                      {r.journal}
+                    </a>
+                  </span>
+                ))}{" "}
+                (MDPI). {profile.phd}.
               </p>
               <div className={`${styles.actions} ${styles.enter}`} style={step(4)}>
                 <a className={styles.primary} href={`mailto:${profile.email}`}>
@@ -413,6 +423,56 @@ export default function Home() {
           <Coauthors />
           <div data-reveal>
             <Publications />
+          </div>
+        </section>
+
+        {/* Editorial roles -------------------------------------------- */}
+        <section
+          id="editorial"
+          className={`${styles.section} ${styles.tinted}`}
+          aria-labelledby="editorial-h"
+        >
+          <div className={styles.sectionHead} data-scan>
+            <p className={styles.eyebrow}>Editorial roles</p>
+            <h2 id="editorial-h">Editorial boards and Special Issues</h2>
+          </div>
+          <div className={styles.people} data-reveal>
+            <div>
+              <h3>Current</h3>
+              <ul data-stagger>
+                {editorialRoles.current.map((r) => (
+                  <li key={r.journal}>
+                    <span className={styles.personName}>
+                      {r.role},{" "}
+                      <a href={r.url} target="_blank" rel="noreferrer">
+                        {r.journal}
+                      </a>{" "}
+                      ({r.publisher})
+                    </span>
+                    <span>{r.period}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3>Previous</h3>
+              <ul data-stagger>
+                {editorialRoles.previous.map((r) => (
+                  <li key={r.issue}>
+                    <span className={styles.personName}>
+                      {r.role}, {r.journal} ({r.publisher})
+                    </span>
+                    <span>
+                      Special Issue:{" "}
+                      <a href={r.url} target="_blank" rel="noreferrer">
+                        {r.issue}
+                      </a>
+                    </span>
+                    <span>{r.period}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </section>
 

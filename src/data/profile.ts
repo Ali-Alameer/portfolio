@@ -151,6 +151,17 @@ export const grants: Grant[] = [
   { title: "Applied AI safety training programme", funder: "Industry", amount: 16000, kind: "Consultancy", status: "Previous" },
 ];
 
+export const editorialRoles = {
+  current: [
+    { role: "Editorial Board Member", journal: "AI for Society", publisher: "MDPI", url: "https://www.mdpi.com/journal/aisoc/editors", period: "November 2026 to present" },
+    { role: "Editorial Board Member", journal: "AI and Precision Agriculture", publisher: "MDPI", url: "https://www.mdpi.com/journal/aipa", period: "December 2026 to present" },
+  ],
+  previous: [
+    { role: "Guest Editor", journal: "Agriculture", publisher: "MDPI", issue: "Machine Vision Solutions and AI-Driven Systems in Agriculture", url: "https://www.mdpi.com/journal/agriculture/special_issues/12Q30J6VA5", period: "Until July 2024" },
+    { role: "Guest Editor", journal: "Agriculture", publisher: "MDPI", issue: "Application of Sensor Technologies in Livestock Farming", url: "https://www.mdpi.com/journal/agriculture/special_issues/Z4GL8O0MNM", period: "Until July 2024" },
+  ],
+};
+
 export const modules = [
   {
     name: "Deep Learning",
